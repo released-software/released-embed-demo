@@ -43,7 +43,7 @@ Because the token is fetched after the page loads, the roadmap appears once that
 
 ### Prerequisites
 
-- Node.js 22+
+- Node.js 26+
 - A Released account with embed access
 - Your Released credentials: shared secret, account ID and channel ID
 - A [Cloudflare account](https://dash.cloudflare.com/sign-up) (only to deploy)
